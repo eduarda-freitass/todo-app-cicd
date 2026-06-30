@@ -36,7 +36,7 @@ HTML = """
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Lista de Tarefas — CI/CD funcionando!</title>
+  <title>Lista de Tarefas — CI/CD funcionando de forma uniforme</title>
   <style>
     body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
     h1 { color: #333; }
